@@ -12,7 +12,7 @@ const SOCIAL_LINKS = {
 // ============================================================
 // Profile Image (base64 placeholder — replace with your own)
 // ============================================================
-const PROFILE_IMAGE = "/mnt/user-data/uploads/shared_image.jpeg";
+const PROFILE_IMAGE = "/profile.jpeg";
 
 // ============================================================
 // Custom Hook: Intersection Observer for scroll reveal
@@ -557,22 +557,15 @@ function HeroSection() {
                 justifyContent: "center",
               }}
             >
-              <div
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: "4rem",
-                  background: "linear-gradient(135deg, rgba(6,182,212,0.15), rgba(129,140,248,0.15))",
-                  color: "#06b6d4",
-                  fontFamily: "'Outfit', sans-serif",
-                  fontWeight: 700,
-                }}
-              >
-                SG
-              </div>
+             <img
+  src={PROFILE_IMAGE}
+  alt="profile"
+  style={{
+    width: "100%",
+    height: "100%",
+    objectFit: "cover"
+  }}
+/>
             </div>
           </div>
         </div>
